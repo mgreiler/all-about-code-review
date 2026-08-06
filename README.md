@@ -151,6 +151,7 @@ community/)
 
 
 ## AI Code Review Tools
+- [Bubo](https://github.com/mountainowl/bubo): Self-hosted AI code review for GitHub pull requests and GitLab merge requests, with evidence-backed inline findings and repository-feedback learning.
 - [Codemindai](https://codemindai.com/): Review code with the power of AI. Works for GitLab or Github.
 
 
