@@ -190,4 +190,5 @@ community/)
 
 ## Practice Code Snippets
 - [Vulnerable code snippets from We Hack](https://github.com/yeswehack/vulnerable-code-snippets)
+- [DiffDojo: review realistic pull requests with planted bugs and get graded on what you caught](https://diffdojo.com)
 
