@@ -2,6 +2,34 @@
 
 A curated expansion of the Awesome Code Review tools list. Discovery source: all **104 open pull requests** in [joho/awesome-code-review](https://github.com/joho/awesome-code-review/pulls), including proposed README diffs, examined on 23 December 2026. Each listed project was cross-checked against its repository, product page, documentation or store listing; the old list is not an endorsement.
 
+## Ten promising tools to explore first
+
+These are the ten I would investigate first from the full directory. The shortlist balances practical code review value, different approaches to oversight, ease of getting started, and evidence of an existing community or customer base. It intentionally excludes projects for which only a maintainer's submission or a tiny, unverified audience was found.
+
+| # | Tool / where to get it | Best use case | Ease of setup | Popularity & traction | Review potential | Adoption evidence |
+|---:|---|---|:---:|:---:|:---:|---|
+| 1 | [CodeRabbit](https://coderabbit.ai/) · hosted PR review app | Automated first-pass review, change summaries and candidate findings before human review. | ★★★★☆ | ★★★★★ | ★★★★★ | Provider reports 20,000 customers and publishes [named customer cases](https://www.coderabbit.ai/case-studies), including Swiggy. |
+| 2 | [CodeScene](https://codescene.com/) · hosted/self-managed code health analysis | Focus review on risky changes, architectural hot spots and technical debt, not just individual defects. | ★★★☆☆ | ★★★★☆ | ★★★★★ | [Named customer cases](https://codescene.com/customers), including Carterra, DFDS and StickerApp. |
+| 3 | [Kodus](https://github.com/kodustech/kodus-ai) · hosted or self-hosted PR agent | Apply a team's review and architectural rules consistently while controlling model choice. | ★★★☆☆ | ★★★★☆ | ★★★★★ | [Brendi's vendor-published case study](https://kodus.io/en/how-brendi-cut-review-time-by-70) describes rollout to a 25-developer team. |
+| 4 | [OpenQodex](https://github.com/openqodex/openqodex) · CLI and GitHub Action | Independent automated review before push, with scanners and model-based inspection; useful for staged oversight. | ★★★☆☆ | ★★★★☆ | ★★★★★ | Roughly 1.7k stars and 112 forks in the checked repository; [multiple external contributors](https://github.com/openqodex/openqodex/pulls). No verified production adoption count. |
+| 5 | [Octotree](https://chromewebstore.google.com/detail/octotree-github-code-tree/bkhaagjahfmjljalopjnoealnfndnagc) · browser extension | Make a human's code navigation and comprehension easier during GitHub review. | ★★★★★ | ★★★★★ | ★★★★☆ | Chrome Web Store reports 200,000 users; the count is for the extension, not code review specifically. |
+| 6 | [DeepSource](https://deepsource.com/) · repository-integrated analysis platform | Combine static analysis and automated feedback to find routine security and quality issues before merge. | ★★★★☆ | ★★★★☆ | ★★★★☆ | [Customer case studies](https://deepsource.com/customers) report adoption of PR analysis; no independent usage count asserted here. |
+| 7 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) · coding-agent skill and GitHub Action | Surface maintainability, design and architectural concerns from software engineering literature. | ★★★☆☆ | ★★★★☆ | ★★★★☆ | Roughly 1.6k stars and 77 forks; [community compatibility request](https://github.com/hyhmrright/brooks-lint/issues/14). Production adoption not quantified. |
+| 8 | [git-lrc](https://github.com/HexmosTech/git-lrc) · Git CLI and commit hook | Offer short AI review feedback before commits, when the author still has context. | ★★★★☆ | ★★★★☆ | ★★★★☆ | Roughly 1.5k stars and 187 forks; [external bug report](https://github.com/HexmosTech/git-lrc/issues/128). Check license, data handling and current security updates before rollout. |
+| 9 | [Gito](https://github.com/Nayjest/Gito) · CLI and GitHub Actions | Model-agnostic automated review with configurable context for local changes and PRs. | ★★★☆☆ | ★★★☆☆ | ★★★★☆ | Roughly 495 stars and 45 forks; [external contributors](https://github.com/Nayjest/Gito/pulls). Team adoption figures unverified. |
+| 10 | [Vestige](https://github.com/samvallad33/vestige) · local agent tooling | Inspect provenance and signed evidence of agent-authored changes, a promising complement to risk-based code review rather than a conventional reviewer. | ★★☆☆☆ | ★★★☆☆ | ★★★★☆ | Roughly 667 stars and 74 forks; [public feature requests](https://github.com/samvallad33/vestige/issues/38). Usage of review-specific features unverified. |
+
+**How the stars are assigned (editorial estimates, not test results):**
+
+- **Ease of setup:** ★★★★★ simple browser install; ★★★★☆ hosted integration or straightforward CLI; ★★★☆☆ configuration, agent/model setup or deployment work; ★★☆☆☆ more involved infrastructure or workflow integration.
+- **Popularity & traction:** ★★★★★ substantial publicly reported user/customer base; ★★★★☆ named customer deployments OR approximately 1,000+ stars plus visible community activity; ★★★☆☆ hundreds of stars and public community activity. Counts are approximate snapshots; stars, forks and contributions do not equal active users.
+- **Review potential:** ★★★★★ directly addresses a major review or oversight need with a distinctive, documented approach; ★★★★☆ useful complementary capability or a strong specific use case. This is potential value, not measured review accuracy, security, or developer productivity.
+- The order reflects editorial judgment about relevance and diversity of approaches rather than a mathematical average. Commercial customer evidence is vendor-reported; public repository signals do not establish production maturity. No tool was installed or hands-on tested for these ratings.
+
+**Where to start:** CodeRabbit for an established automated-review baseline; CodeScene for change risk and cognitive/technical debt; OpenQodex for independent pre-push review; Octotree for keeping human comprehension in the loop. I'd pilot on non-sensitive repositories first and evaluate the outcomes against existing review practices.
+
+
+
 ## How to read the maturity signals
 
 - **Established usage signal:** public customer examples or marketplace usage figures were found. Vendor-reported claims are identified; this is not independent proof of effectiveness.
