@@ -10,6 +10,7 @@ If you want to suggest a new ressource, please open a pull request.
 - [Company Insights](#company-insights)
 - [Code Review Articles](#code-review-articles)
 - [Code Review Tools](#code-review-tools)
+- [Emerging and Notable Code Review Tools](emerging-code-review-tools.md)
 - [Code Review Videos](#code-review-videos)
 - [Code Review Checklists](#code-review-checklists)
 
@@ -122,6 +123,9 @@ community/)
 
 
 ## Code Review Tools
+
+For the expanded, evidence-labeled directory of 79 review tools (human review, risk triage, AI review and verification, workflow, and security), see [Emerging and Notable Code Review Tools](emerging-code-review-tools.md). The directory distinguishes usage evidence from early experiments and projects whose adoption is unknown.
+
 - [Crucible](https://www.atlassian.com/software/crucible) Atlassian's on-premise code review tool.
 - [Codacy](https://www.codacy.com/) Static analysis tool that acts as automated code review.
 - [CodeGuru](https://aws.amazon.com/codeguru): Amazon's AI enabled automated code analysis tool.
