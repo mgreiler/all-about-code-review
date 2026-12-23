@@ -6,7 +6,7 @@ For more insights into code reviews go to [awesomecodereviews.com](https://www.a
 Contributions welcome - especially highlighting how different companies do code reviews.
 If you want to suggest a new resource, please open a pull request.
 
-*Last reviewed: December 23, 2026.* Historical articles remain when their links are available and the content is still useful. Unverified or unavailable historical links (including older social posts and recordings) were removed from the active list, not assumed deleted from the internet. Earlier versions are preserved in Git history.
+*Last reviewed: December 23, 2026.*
 
 ## Contents
 - [Company Insights](#company-insights)
