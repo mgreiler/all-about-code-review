@@ -4,7 +4,9 @@ This is a curated collection of articles, tools, checklists and other awesome re
 For more insights into code reviews go to [awesomecodereviews.com](https://www.awesomecodereviews.com/).
 
 Contributions welcome - especially highlighting how different companies do code reviews.
-If you want to suggest a new ressource, please open a pull request.
+If you want to suggest a new resource, please open a pull request.
+
+*Last reviewed: December 23, 2026.* Historical articles remain when their links are available and the content is still useful. Unverified or unavailable historical links (including older social posts and recordings) were removed from the active list, not assumed deleted from the internet. Earlier versions are preserved in Git history.
 
 ## Contents
 - [Company Insights](#company-insights)
@@ -12,23 +14,30 @@ If you want to suggest a new ressource, please open a pull request.
 - [Code Review Tools](#code-review-tools)
 - [Emerging and Notable Code Review Tools](emerging-code-review-tools.md)
 - [Code Review Videos](#code-review-videos)
+- [AI Code Review Tools](#ai-code-review-tools)
 - [Code Review Checklists](#code-review-checklists)
+- [Interesting Discussions](#interesting-discussions)
+- [Developer Discussions about Code Review](#developer-discussions-about-code-review)
+- [Live Code Reviews](#live-code-reviews)
+- [Software Failures and Lessons for Change Oversight](#software-failures-and-lessons-for-change-oversight)
+- [Initiatives](#initiatives)
+- [Practice Code Snippets](#practice-code-snippets)
 
 
 ## Company Insights
-Inisghts of different companies on their code review practices:
-- [Facebook: Scaling Static Analyses at Facebook](https://research.fb.com/publications/scaling-static-analyses-at-facebook/)
-- [Gitlab's Code Review Values](https://about.gitlab.com/handbook/engineering/workflow/reviewer-values/)
+Insights into how different companies approach code review. Older case studies describe practices at the time of publication; they are not claims about current company policy.
+- [Facebook: Scaling Static Analyses at Facebook](https://discovery.ucl.ac.uk/id/eprint/10084236/)
+- [Meta: Catching bugs before they land with just-in-time tests (2026)](https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/) — A production deployment of change-specific test generation with human oversight.
+- [GitLab's Code Review Values](https://handbook.gitlab.com/handbook/engineering/workflow/reviewer-values/)
 - [Google: Focusing on fast code reviews](https://www.michaelagreiler.com/code-reviews-at-google/)
 - [Google: Code review guidelines](https://google.github.io/eng-practices/review/)
 - [Microsoft: Understanding code review best practices](https://www.michaelagreiler.com/code-reviews-at-microsoft-how-to-code-review-at-a-large-software-company/)
+- [Microsoft: Enhancing Code Quality at Scale with AI-Powered Code Reviews (2025)](https://devblogs.microsoft.com/engineering-at-microsoft/enhancing-code-quality-at-scale-with-ai-powered-code-reviews/) — Lessons from rolling out an internal AI review assistant across the company's pull requests.
 - [Netlify: Feedback Ladders to encode review feedback](https://www.netlify.com/blog/2020/03/05/feedback-ladders-how-we-encode-code-reviews-at-netlify/)
-- [New Relic: Creating Simple and Effective Guidelines for Code Reviews](https://blog.newrelic.com/engineering/code-review-guidelines/)
-- [Palantir: How we do code reviews](https://medium.com/palantir/code-review-best-practices-19e02780015f)
-- [Quora: Using post-commit reviews to increase speed.](https://www.quora.com/q/quoraengineering/Moving-Fast-With-High-Code-Quality)
-- [PayPal's take on code reviews](https://medium.com/paypal-engineering/effective-code-reviews-53d62a203b2f)
-- [Plaid Code Review Culture](https://plaid.com/blog/building-an-inclusive-code-review-culture/)
-- [Raycast: No code reviews by default](https://www.raycast.com/blog/no-code-reviews-by-default/)
+- [Palantir: How we do code reviews](https://blog.palantir.com/code-review-best-practices-19e02780015f)
+- [PayPal's take on code reviews](https://medium.com/paypal-tech/effective-code-reviews-53d62a203b2f)
+- [Plaid Code Review Culture](https://engineering.plaid.com/building-an-inclusive-code-review-culture-at-plaid-ccd4ba601694)
+- [Raycast: No code reviews by default](https://www.raycast.com/blog/no-code-reviews-by-default)
 - [Shopify: Code Review Superpower](https://shopify.engineering/great-code-reviews)
 - [SIG: how we do code reviews](https://medium.com/softwareimprovementgroup/how-we-do-code-reviews-at-sig-6e5189fb1e6c)
 - [Squarespace: Creating a Code Review Culture Part 1](https://engineering.squarespace.com/blog/2019/code-review-culture-part-1)
@@ -39,9 +48,12 @@ Inisghts of different companies on their code review practices:
 This is a list of articles about code reviews grouped by the main topic.
 - [Command Line Code Review](https://blog.jez.io/cli-code-review/)
 
+- Reviewing AI-generated changes and maintaining understanding
+  - [SCOPE: A Staged Change Oversight Model for Agentic Development (2026)](https://michaelagreiler.com/scope/) — Match the depth and type of review to risk and alignment needs.
+  - [Martin Fowler: Fragments, April 2, 2026](https://www.martinfowler.com/fragments/2026-04-02.html) — Reflections on cognitive debt and preserving understanding when agents generate software.
+
 - Do's and Don'ts in Code Reviews
   - [Satirical post about how to make code reviews soul crushing](https://daedtech.com/how-to-use-a-code-review-to-execute-someones-soul/)
-  - [Satirical post: How to make enemies through code reviews](https://repohealth.io/blog/code-review-how-to-make-enemies/)
 - Giving and Receiving Feedback
   - [Code Review Guidelines for Humans](https://phauer.com/2018/code-review-guidelines/)
   - [How to Do Code Reviews Like a Human by Michael Lynch](https://mtlynch.io/human-code-reviews-1/)
@@ -49,19 +61,18 @@ This is a list of articles about code reviews grouped by the main topic.
   - [Unlearning Toxic Behaviors in a Code Review Culture by Sandya Sankarram](https://medium.com/@sandya.sankarram/unlearning-toxic-behaviors-in-a-code-review-culture-b7c295452a3c) A how-to guide for pull requests via how-not-too.
 
 - Stacked Pull Requests:
-  - [Stacked Diffs: Keeping Phabricator Diffs Small by Kurtis Nusbaum](https://medium.com/@kurtisnusbaum/stacked-diffs-keeping-phabricator-diffs-small-d9964f4dcfa6)
+  - [Stacked Diffs: Keeping Phabricator Diffs Small by Kurtis Nusbaum](https://kurtisnusbaum.medium.com/stacked-diffs-keeping-phabricator-diffs-small-d9964f4dcfa6)
   - [Stacked Pull Requests for easier and faster code reviews by Michaela Greiler](https://www.michaelagreiler.com/stacked-pull-requests/)
-  - [Stacked Pull Requests: Keeping GitHub Diffs Small by Grayson Koonce](https://unhashable.com/stacked-pull-requests-keeping-github-diffs-small/)
   - [Stacked Pull Requests Hackernews Discussion](https://news.ycombinator.com/item?id=18119570)
   - [Stacked Pull Request Tools](https://roman.pt/posts/large-pull-requests/)
 
-- Truck-based Development and Code Reviews:
+- Trunk-based Development and Code Reviews:
   - [Code Reviews in Trunk Based Development by Robert Ecker](https://team-coder.com/code-reviews-in-trunk-based-development/)
 
 - [Interpersonal conflicts in code reviews](https://arxiv.org/pdf/2201.05425.pdf)
   -  Rejecting OSS contributions:
     - [SO discussion: unhelpful contribution](https://opensource.stackexchange.com/questions/1556/how-to-react-to-unhelpful-contributions-to-otherwise-unnoticed-projects)
-    - [Linus Torvald rejecting a security fix](https://lkml.org/lkml/2020/6/1/726)
+    - [Linus Torvalds rejecting a security fix](https://lkml.org/lkml/2020/6/1/726)
     - [Open source, not open contribution](https://news.ycombinator.com/item?id=25940195) and [project](https://github.com/benbjohnson/litestream)
     - [The art of closing](https://blog.jessfraz.com/post/the-art-of-closing/)
     - [Conflict management in OSS](https://codeengineered.com/blog/2018/open-source-conflict/)
@@ -69,7 +80,7 @@ This is a list of articles about code reviews grouped by the main topic.
 - Bias in Code Reviews
   - [Facebook rejects female engineers’ code more often, analysis finds](https://www.theverge.com/2017/5/2/15517302/facebook-female-engineers-gender-bias-studies-report)
   - [Did gender bias drive code review differences at Facebook?](https://medium.com/inclusion-insights/did-gender-bias-drive-code-review-differences-at-facebook-2e1e4dbd8d62)
-  - [Research study: Gender bias in open source pull requests](https://www.researchgate.net/publication/308716997_Gender_bias_in_open_source_Pull_request_acceptance_of_women_versus_men)
+  - [Research study: Gender bias in open source pull requests](https://peerj.com/articles/cs-111.pdf)
 
 - Splitting Up Too Large Code Reviews
   - [Shrinking Code Reviews](https://alexgaynor.net/2015/dec/29/shrinking-code-review/)
@@ -77,85 +88,79 @@ This is a list of articles about code reviews grouped by the main topic.
   - [Breaking up code](https://softwareengineering.stackexchange.com/questions/244688/breaking-up-classes-and-methods-into-smaller-units)
   - [Strategies for Small PRs](https://artsy.github.io/blog/2021/03/09/strategies-for-small-focused-pull-requests/)
   - [Planning Fallacy - why we underestimate work](https://thedecisionlab.com/biases/planning-fallacy)
-  - [The art of small PRs](https://www.redoxengine.com/blog/the-art-of-the-small-pr/)
-  - [Iterative reviewing without PRs using CodeStream](https://www.codestream.com/blog/smaller-pull-requests-are-like-faster-horses)
 
 
 - Best Practices:
-  - [Making Good Code Reviews Better](https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/)   
-  - [20 questions for a valuable code review](https://www.darraghoriordan.com/2021/12/28/21-questiosn-how-to-do-valuable-code-reviews/)
-  
-— Rejecting OSS contributions
-  — [Stack Overflow discussion: unhelpful contribution](https://opensource.stackexchange.com/questions/1556/how-to-react-to-unhelpful-contributions-to-otherwise-unnoticed-projects)
-  — [Linus Torvald rejecting a security fix](https://lkml.org/lkml/2020/6/1/726)
+  - [Making Good Code Reviews Better](https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/)
+  - [20 questions for a valuable code review](https://www.darraghoriordan.com/2021/12/28/21-questiosn-how-to-do-valuable-code-reviews)
+
   - [Using labels to make comments clearer: conventional comments](https://conventionalcomments.org/)
 - Open Source Best Practices
   - [Open source maintainer guide](https://opensource.guide/best-practices/)
   - [Building Welcoming Communities](https://opensource.guide/building-community/)
   - [Ten simple rules for helping newcomers become contributors to open projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007296)
-- Clean code and smells/ anti-patterns
-community/)
-  - [185 code smells](https://maximilianocontieri.com/series/code-smells)
-  
+- Clean code, smells and anti-patterns
+  - [Code Smells series by Maxi Contieri](https://dev.to/mcsee/series/9470)
+
 - Code Review Survey
-  - [Smartbear cide review survey 2021](https://smartbear.com/blog/top-10-insights-on-the-state-of-code-review/)
+  - [SmartBear historical code review survey (2021)](https://smartbear.com/blog/top-10-insights-on-the-state-of-code-review/)
 
 ## Interesting Discussions
-- [Tweet about why PRs are a bad idea](https://twitter.com/allenholub/status/1424040299764932623?s=20)
-- [How to speed up code review assignment](https://news.ycombinator.com/item?id=11416746)
-- [What do we know about the ROI of code reviews?](https://twitter.com/hhariri/status/1315606185937166336?s=20)
-- [Discussion about PR foucs: Clean code not good. Bugs much better.](https://twitter.com/copyconstruct/status/1317277666823741440?s=20)
-- [AWS team lead summarizes how to do PRs](https://twitter.com/curtiseinsmann/status/1317149417330364421?s=20)
-- [How does one get better at reading code?](https://twitter.com/Madisonkanna/status/1463596918496399362?s=20)
-- [Code Review Guidelines](https://twitter.com/gkcs_/status/1475781104821063681?s=20)
-- [What to talk about when talking abot code reviews?](https://twitter.com/sback_/status/1488792150158495746?s=20&t=t5_-h_dBv8fG8ujfTjUF-w)
-- Mini JavaScript Code Reviews in a Tweet from Simon Høiberg
-  - [What to do about the average function?](https://twitter.com/SimonHoiberg/status/1317488112147234817?s=20)
-  - [Should we approve or reject?](https://twitter.com/SimonHoiberg/status/1313803838357467136?s=20)
-  - [Clean refactoring?](https://twitter.com/SimonHoiberg/status/1310136847197061121?s=20)
-  - [What about this DOM element?](https://twitter.com/SimonHoiberg/status/1311191044915179521?s=20)
-  - [Using the filter method in JavaScript](https://twitter.com/SimonHoiberg/status/1320299813657825281?s=20)
-- [Subjectivity of clean code](https://twitter.com/tottinge/status/1649172861670821889?s=46&t=tYr5H3Z8rM69vGoM-6z9bA)
+- [Ask HN: How do you review code?](https://news.ycombinator.com/item?id=11416746)
+- [Comprehension Debt: The Hidden Cost of AI-Generated Code (2026 discussion)](https://news.ycombinator.com/item?id=47761005) — Practitioners reflect on review burden and maintaining understanding.
 
 ## Code Review Videos
 - [10 Tips on How to give respectful code review feedback by Michaela Greiler](https://youtu.be/NNXk_WJzyMI)
-- [Amazing Code Reviews: Creating a Superhero Collective by Alejandro Lujan for GOTO 2019](https://youtu.be/ly86Wq_E18o)
+- [Amazing Code Reviews: Creating a Superhero Collective by Alejandro Lujan for GOTO 2019](https://www.youtube.com/watch?v=ly86Wq_E18o)
+- [Small PRs, Big Impact: The Art and Science of Effective Code Reviews (GOTO 2025)](https://gotopia.tech/articles/359/small-prs-big-impact-art-and-science-of-code-reviews) — Adrienne Braganza Tacke and Saša Jurić discuss focused changes and constructive review feedback.
+- [Agentic AI and Code Reviews: Patterns and Case Studies (AI Summit 2026)](https://videos.itrevolution.com/watch/1233844564/?playlist=event%3AAI+Summit+Fall+2026) — Randy Shoup and Michelle Gill discuss adapting review workflows for agent-generated code (free account required to watch).
 
 
 ## Code Review Tools
 
-For the expanded, evidence-labeled directory of 79 review tools (human review, risk triage, AI review and verification, workflow, and security), see [Emerging and Notable Code Review Tools](emerging-code-review-tools.md). The directory distinguishes usage evidence from early experiments and projects whose adoption is unknown.
+A concise list of established tools and useful review infrastructure. For the [top ten promising tools](emerging-code-review-tools.md#ten-promising-tools-to-explore-first) and the broader directory of emerging tools, see [Emerging and Notable Code Review Tools](emerging-code-review-tools.md). The directory distinguishes known adoption from experimentation.
 
-- [Crucible](https://www.atlassian.com/software/crucible) Atlassian's on-premise code review tool.
-- [Codacy](https://www.codacy.com/) Static analysis tool that acts as automated code review.
-- [CodeGuru](https://aws.amazon.com/codeguru): Amazon's AI enabled automated code analysis tool.
-- [CodeSandbox CI bot](https://codesandbox.io/docs/ci) builds and deploys every pull request to allow code reviewers to see the code change in action.
-- [CodeSee](https://www.codesee.io/): Visualize your codebase for code reviews.
-- [CodeStream](https://www.codestream.com/) Code Collaboration Tool that allows for continious code reviews.
-- [Gerrit](https://www.gerritcodereview.com/) Open source git code review tool originating out of Google.
-- [GitHub](https://github.com) Git hosting and pioneer of the "Pull Request".
-- [Gitpod](https://gitpod.io) Code review pull requests in a full IDE within your browser.
-- [GitRise](https://www.gitrise.com/) Slack Reminders for GitHub pull requests
-- [Kiro](https://www.kiro.io/) GitHub app that is your PR coach: review reminder and reviewer selection.
-- [LGTM](https://lgtm.com) Automated Git code review for GitHub and Bitbucket pull requests for finding security vulnerabilities and code quality issues.
-- [Phabricator](https://www.phacility.com/phabricator/) Open source git/mercurial/svn code review tool originating out of Facebook.
-- [Prout: Deploy Reminder](https://github.com/guardian/prout) that reminds you that your pull request has been deployed in production and is ready to be tested.
-- [PullRequest](https://www.pullrequest.com/) Code review as a service for GitHub pull requests.
-- [Pull Reminders](https://pullreminders.com) Automated Slack reminders and metrics for GitHub pull requests.
-- [Reviewable](https://reviewable.io/) Code review tool built on top of GitHub pull requests.
-- [Review Board](https://www.reviewboard.org/) Open source review tool that is SCM/platform neutral.
-- [ReviewNB](https://www.reviewnb.com/) Code review tool dedicated to review Jupyter Notebooks.
-- [Rubberduck](https://www.rubberduck.io) Browser extension to adds code-aware navigation to GitHub pull requests.
-- [Sider](https://sider.review/) Automated code review service for GitHub.
-- [Softagram](https://softagram.com/) Automated code change visualization (and dependency analytics) for pull requests, merge requests (GitLab) and patch sets (Gerrit).
-- [SonarCloud](https://sonarcloud.io) Detect code smells, bugs and vulnerabilities in Azure DevOps, Bitbucket and GitHub repositories.
-- [TugBoat](https://www.tugboat.qa/) Builds and deploys each pull request for easier previews of the code under review.
-- [Upsource](https://www.jetbrains.com/upsource/) JetBrain's on-premise git/mercurial/perforce/svn code review tool.
-- [whatthediff.ai](https://whatthediff.ai/) AI based code review tool that explains your PR
+- [Codacy](https://www.codacy.com/) — Automated static analysis, code quality and security checks.
+- [CodeScene](https://codescene.com/) — Behavioral code analysis and code health metrics to identify risky changes, architectural problems and technical debt. Established commercial product with published customer cases.
+- [CodeSandbox CI](https://ci.codesandbox.io/) — Builds preview sandboxes for pull requests, so reviewers can examine working changes.
+- [DeepSource](https://deepsource.com/) — Automated static and AI-assisted quality and security analysis for pull requests; established product with customer cases.
+- [Gerrit](https://www.gerritcodereview.com/) — Open-source Git code review system.
+- [GitHub](https://github.com/) — Repository hosting with pull request review, comments, approvals and branch protection.
+- [GitHub code scanning / CodeQL](https://docs.github.com/en/code-security/concepts/code-scanning/code-scanning) — Security analysis integrated with pull requests, the successor to LGTM.com.
+- [GitHub scheduled reminders](https://docs.github.com/en/subscriptions-and-notifications/concepts/scheduled-reminders) — Slack notifications for outstanding reviews, replacing the retired Pull Reminders service.
+- [HackerOne Code (formerly PullRequest)](https://www.pullrequest.com/about/) — Code review and security assessment combining human expertise and AI.
+- [Octotree](https://chromewebstore.google.com/detail/octotree-github-code-tree/bkhaagjahfmjljalopjnoealnfndnagc) — Browser extension for code navigation and GitHub review; Chrome Web Store reports 200,000 extension users.
+- [Phorge](https://github.com/phorgeit/phorge) — Community-maintained successor to Phabricator, including code review and auditing.
+- [Prout: Deploy Reminder](https://github.com/guardian/prout) — Deployment notifications for pull requests; check current maintenance before adopting.
+- [Reviewable](https://reviewable.io/) — GitHub pull request review interface.
+- [Review Board](https://www.reviewboard.org/) — Open-source, SCM-independent review tool.
+- [ReviewNB](https://www.reviewnb.com/) — Reviews changes to Jupyter notebooks.
+- [Softagram Analyzer](https://softagram.com/en/softagram-analyzer) — Visual reports of the architectural impact of pull requests.
+- [SonarQube Cloud (formerly SonarCloud)](https://www.sonarsource.com/products/sonarqube/cloud/) — Automated code quality and security analysis.
+- [Tugboat](https://www.tugboatqa.com/) — Deploy previews for branches and pull requests so reviewers can test actual behavior.
 
+### Legacy or retired tools
+
+The following products may appear in older articles but are no longer recommended for new adoption:
+
+- [Atlassian Crucible](https://www.atlassian.com/software/crucible) — New sales ended in May 2025; Atlassian states support and maintenance end May 15, 2028.
+- [Amazon CodeGuru Reviewer](https://docs.aws.amazon.com/codeguru/latest/reviewer-ug/codeguru-reviewer-availability-change.html) — No new repository associations since November 7, 2025; existing associations can continue. AWS recommends considering Amazon Q Developer or Inspector for relevant capabilities.
+- [CodeStream](https://docs.newrelic.com/eol/2026/05/eol-05-11-26-codestream/) — New Relic's IDE extension reached end-of-life November 5, 2026.
+- [CodeSee](https://gitkraken.com/press/gitkraken-acquires-codesee-launches-devex-platform) — Acquired by GitKraken in 2024; the original standalone product site is no longer available.
+- [LGTM.com](https://github.blog/news-insights/product-news/the-next-step-for-lgtm-com-github-code-scanning/) — Discontinued in favor of GitHub code scanning.
+- [Phabricator](https://github.com/phacility/phabricator) — No longer actively maintained upstream since June 2021; see Phorge instead.
+- [Pull Reminders / Pull Panda](https://github.blog/changelog/2022-03-23-pull-panda-is-shutting-down/) — Discontinued; use GitHub's built-in reviewer assignment and reminders.
+- [Upsource](https://blog.jetbrains.com/upsource/2022/01/31/upsource-end-of-sales-announcement/) — JetBrains stopped new and renewal sales in February 2022 and ended technical support in January 2023.
+
+The original GitRise and Codemindai domains are parked; Kiro's old PR coach, Rubberduck's browser extension and Sider's original review service could not be verified as current offerings. Gitpod Classic moved to Ona; it is primarily development environment infrastructure rather than a dedicated review tool. Those outdated or unverified listings have been removed from the recommendations.
 
 ## AI Code Review Tools
-- [Codemindai](https://codemindai.com/): Review code with the power of AI. Works for GitLab or Github.
+
+- [CodeRabbit](https://coderabbit.ai/) — Established AI-assisted PR reviews with summaries, inline findings and configurable guidance; published customer cases.
+- [Kodus](https://github.com/kodustech/kodus-ai) — Customizable AI PR reviewer with team-specific rules, model choice and self-hosting options; published customer cases.
+- [What the Diff](https://whatthediff.ai/) — AI-assisted PR descriptions, change summaries and suggested improvements.
+
+See the [ranked top ten and complete tool directory](emerging-code-review-tools.md#ten-promising-tools-to-explore-first) for additional options and public adoption evidence.
 
 
 ## Code Review Checklists
@@ -164,34 +169,36 @@ For the expanded, evidence-labeled directory of 79 review tools (human review, r
 - [30+ items for Reviewing Java Code](https://www.java-success.com/30-java-code-review-checklist-items/) A checklist with concrete examples, covering aspects relevant to object-oriented programming.
 - [Frontend pull request checklist](https://github.com/sapegin/frontend-pull-request-checklist) This a meta checklist that makes sure you have done all necessary checks before your frontend code goes through a pull request.
 - [Practical short checklist](https://github.com/ryanmcdermott/code-review-tips): Shows a couple of basic readability/maintainability and security issues to check for.
-- [Short Checklist for C#](https://github.com/samuelwill/csharp-code-review-checklist): Highlightning some basic checks.
+- [Short Checklist for C#](https://github.com/samuelwill/csharp-code-review-checklist): Highlighting some basic checks.
+- [OWASP Secure Code Review Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html) — A structured checklist for security-sensitive changes and the kinds of vulnerabilities requiring contextual human judgment.
 
 
 ## Developer Discussions about Code Review
-- [Discussion on UX of Goodle Critique and other code review tools](https://news.ycombinator.com/item?id=19102930)
+- [Discussion on UX of Google Critique and other code review tools](https://news.ycombinator.com/item?id=19102930)
+- [Harvard researchers find AI coding agents shifted the bottleneck to code review (2026 discussion)](https://news.ycombinator.com/item?id=50538303) — Discussion of the role of code review in onboarding, architectural alignment and risk.
 
 
 ## Live Code Reviews
 - [Code Review on YouTube for Python](https://youtu.be/Tf70szZwWgA): Small Pyhton game, where the reviewer also uses tests to see how the code works. Part of the review is fixing one bug, and making it Pep 8 conform, as well as fixing static analysis problems.
-- [Java code review with a focus on making the code DRY](https://www.youtube.com/watch?v=uD37ZTosqmI&ab_channel=strager): Applying the don't repeat yourself principle during a code review.
-- [Live refactoring of React code](https://www.youtube.com/watch?v=CF7uDDDe2BM&ab_channel=WebDevCody)
-- [Live C++ Code Review](https://www.youtube.com/watch?v=rFnRzW3vvsQ&ab_channel=C%2B%2BWeeklyWithJasonTurner)
-- [GERMAN: Code review JavaScript](https://www.youtube.com/watch?v=LxGDI0aG3rk&ab_channel=thenativewebGmbH)
-- [Live Code Review - CTRE](https://www.youtube.com/watch?v=h1Qf_DYpfqs&ab_channel=C%2B%2BWeeklyWithJasonTurner): Reviewing a compile time PCRE compatible regular expression matcher - Compile time regular expressions
-- [Security focused code review](https://www.youtube.com/watch?v=xBZps1k1sxI&ab_channel=FarahHawa): Bug bounty style review
-- [Review for/by data scientists](https://www.youtube.com/watch?v=i6kVLu_Jx7M&ab_channel=Kaggle)
-- [Flutter Code Review](https://www.youtube.com/watch?v=76P_0-loqzM&ab_channel=Flutter): 
+- [Java code review with a focus on making the code DRY](https://www.youtube.com/watch?v=uD37ZTosqmI): Applying the don't repeat yourself principle during a code review.
+- [Live refactoring of React code](https://www.youtube.com/watch?v=CF7uDDDe2BM)
+- [Live Code Review - CTRE](https://www.youtube.com/watch?v=h1Qf_DYpfqs): Reviewing a compile-time PCRE-compatible regular expression matcher.
+- [The Most Professional C++ Project I've Ever Reviewed (The Cherno, 2025)](https://www.youtube.com/watch?v=8bNsCBkX_bA) — A real project walkthrough and review.
+- [Review for/by data scientists](https://pycon.de/archive/2022/talks/a-data-scientist-s-guide-to-code-reviews/)
 
-## Losses due to low-quality software and technical debt
-- [Security upgrades by major banks in wake of Russian cyber hacks spark IT glitches and crash mobile banking](https://www.dailymail.co.uk/news/article-6217839/Chaos-HSBC-customers-hundreds-locked-account.html)
-- [Millions more bank customers hit by online account misery](https://www.thetimes.co.uk/article/millions-more-bank-customers-hit-by-online-account-misery-7xkcstxj3)
-- [Traders switch to rival after IT bug downs London Stock Exchange](https://www.thetimes.co.uk/edition/business/traders-switch-to-rival-after-it-bug-downs-london-stock-exchange-ct06tmlmp)
-- [Frequent Software Releases, Updates May Injure App Security](https://www.darkreading.com/application-security/frequent-software-releases-updates-may-injure-app-security/d/d-id/1330412)
+## Software failures and lessons for change oversight
+
+These incident reports illustrate the consequences of change risk and inadequate validation; they do not establish that code review alone would have prevented the incidents.
+- [Frequent Software Releases, Updates May Injure App Security](https://www.darkreading.com/application-security/frequent-software-releases-updates-may-injure-app-security)
+- [CrowdStrike: Channel File 291 incident root cause analysis (2024)](https://www.crowdstrike.com/content/dam/crowdstrike/www/en-us/wp/2024/08/Executive-Summary_Root-Cause-Analysis_Channel-File-291.pdf) — Configuration changes, testing gaps and rollout safeguards.
+- [Cloudflare: November 18, 2025 outage postmortem](https://blog.cloudflare.com/18-november-2025-outage/) — The impact of a configuration change and lessons for failure containment.
 
 
 ## Initiatives
 - [Code Review in Research by the Oxford Code Review Network](https://github.com/OxfordCodeReviewNet/)
+- [Awesome Code Review Research](https://github.com/mgreiler/awesome-code-review-research) — A collection of research on code review for readers wanting to go beyond practitioner guidance.
 
 ## Practice Code Snippets
-- [Vulnerable code snippets from We Hack](https://github.com/yeswehack/vulnerable-code-snippets)
+- [Vulnerable code snippets from YesWeHack](https://github.com/yeswehack/vulnerable-code-snippets)
+- [OWASP WebGoat](https://owasp.org/projects/webgoat/) — Deliberately vulnerable training application for practicing security-oriented code inspection in a controlled environment.
 
