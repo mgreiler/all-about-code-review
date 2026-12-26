@@ -40,7 +40,7 @@ Figures are snapshots from public pages, not live telemetry. No tool was install
 
 ## Tools by purpose
 
-The entries below are candidates for exploration, not endorsements. The 67 entries include 66 previously assessed emerging or unverified tools and one newly proposed local contribution. Older products with uncertain current usage or maintenance are marked provisional rather than treated as established. Every previously cataloged tool with credible sustained adoption is now maintained only in the main README. Source PRs and evidence for moved entries are preserved there.
+The entries below are candidates for exploration, not endorsements. The 68 entries include 66 previously assessed emerging or unverified tools and two newly proposed local contributions. Older products with uncertain current usage or maintenance are marked provisional rather than treated as established. Every previously cataloged tool with credible sustained adoption is now maintained only in the main README. Source PRs and evidence for moved entries are preserved there.
 
 ### Human review interfaces and comprehension
 
@@ -87,6 +87,7 @@ The entries below are candidates for exploration, not endorsements. The 67 entri
 - [CodeCritic](https://github.com/CodeCritic-Reviews/review-action) Action that posts potential problems to a PR and can gate on severity; repository demonstrates self-use. **Maturity / adoption:** Early candidate; treat as experimental: 1 GitHub star, 0 forks; actual usage not verified. (Source PR #164).
 - [CodeHawk](https://codehawk.crossgen-ai.com) GitHub App that automatically comments on possible bugs and security issues. **Maturity / adoption:** Beta per product site; external adoption not verified. (Source PR #98).
 - [CRGPT](https://github.com/minhlucvan/crgpt) CLI that sends Git diffs to a language model for summaries, potential problems and draft review comments. **Maturity / adoption:** Community interest: 29 GitHub stars, 8 forks; actual usage not verified. (Source PR #81).
+- [Depot Review Agents](https://depot.dev/docs/review-agents/overview) Hosted AI reviewers that follow instructions your team writes; each agent reads the diff and surrounding code in a sandbox and can run builds and tests before reporting. Results can be published as GitHub checks. Useful for giving separate concerns, such as correctness or API compatibility, their own reviewer. **Maturity / adoption:** Available since December 2026; paid; adoption unverified.
 - [DigitalWorker Reviewer](https://agiledigitalworker.com/) Read-only reviewer that looks for architectural, quality and test concerns in PRs; use as a second opinion. **Maturity / adoption:** Available; maker presents its own examples, no external adoption verified. (Source PR #156).
 - [Git AutoReview](https://gitautoreview.com) VS Code extension that presents AI review suggestions as drafts for the human to assess; avoids automatically publishing every comment. **Maturity / adoption:** Available; site reports Marketplace rating but user count not verified. (Source PR #104).
 - [git-lrc](https://github.com/HexmosTech/git-lrc) Runs brief AI review checks as developers commit changes; useful for shifting feedback earlier. **Maturity / adoption:** Community interest: 1.5k GitHub stars, 187 forks; actual usage not verified. (Source PR #95).
