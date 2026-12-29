@@ -162,6 +162,7 @@ A single alphabetical list of established review tools, combining human review, 
 - [Veracode](https://www.veracode.com/) — Application-security analysis and risk management that supplements human review. Vendor publishes customer cases. (Upstream #67.)
 - [Visual Expert](https://www.visual-expert.com/) — Static analysis of SQL and application code for database-heavy changes. Provider lists customers. (Upstream #67.)
 - [What the Diff](https://whatthediff.ai/) — AI-assisted PR descriptions, change summaries and suggested improvements. The provider lists named customer testimonials.
+- [contrib-gate](https://github.com/Havertz2/contrib-gate) — GitHub Action and CLI that checks a pull request against your contribution rules (linked issue, tests, AI-use disclosure, scope) and keeps one checklist comment up to date.
 
 <details>
 <summary>Legacy and retired tools (historical context)</summary>
