@@ -138,6 +138,7 @@ A single alphabetical list of established review tools, combining human review, 
 - [CodeSandbox CI](https://ci.codesandbox.io/) — Builds preview sandboxes for pull requests, so reviewers can examine working changes.
 - [CodeScene](https://codescene.com/) — Behavioral code analysis and code health metrics for risky changes, architectural problems and technical debt. [Named customer cases](https://codescene.com/customers), including Carterra, DFDS and StickerApp. (Upstream #67.)
 - [Collaborator](https://smartbear.com/product/collaborator/) — Formal peer review for code and documents, with annotations and traceability. The vendor publishes customer experiences. (Contributor source: upstream #67.)
+- [contrib-gate](https://github.com/Havertz2/contrib-gate) — GitHub Action and CLI that checks a pull request against a repository’s contribution rules (linked issue, tests, AI-use disclosure, scope) and keeps one checklist comment up to date. A newer project; it is listed on the [GitHub Marketplace](https://github.com/marketplace/actions/contrib-gate).
 - [DeepSource](https://deepsource.com/) — Static and AI-assisted quality and security analysis for pull requests. [Vendor customer cases](https://deepsource.com/customers). (Upstream #73.)
 - [Gerrit](https://www.gerritcodereview.com/) — Open-source Git code review system.
 - [GitHub](https://github.com/) — Repository hosting with pull request review, comments, approvals and branch protection.
@@ -162,7 +163,6 @@ A single alphabetical list of established review tools, combining human review, 
 - [Veracode](https://www.veracode.com/) — Application-security analysis and risk management that supplements human review. Vendor publishes customer cases. (Upstream #67.)
 - [Visual Expert](https://www.visual-expert.com/) — Static analysis of SQL and application code for database-heavy changes. Provider lists customers. (Upstream #67.)
 - [What the Diff](https://whatthediff.ai/) — AI-assisted PR descriptions, change summaries and suggested improvements. The provider lists named customer testimonials.
-- [contrib-gate](https://github.com/Havertz2/contrib-gate) — GitHub Action and CLI that checks a pull request against your contribution rules (linked issue, tests, AI-use disclosure, scope) and keeps one checklist comment up to date.
 
 <details>
 <summary>Legacy and retired tools (historical context)</summary>
